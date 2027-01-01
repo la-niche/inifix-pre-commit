@@ -21,14 +21,14 @@ requires-python = ">=3.11"
 
 # reproduce the entire dependency tree from inifix-cli, with exact versions pinned
 dependencies = [
-    "inifix-cli==1.1.0",
-    "click==8.3.3",
-    "inifix==7.0.0",
-    # via click
-    # should be removed when click is upgraded to 8.5 or newer
-    # https://github.com/pallets/click/pull/3505
-    "colorama==0.4.6 ; platform_system == 'Windows'",
+    "click==8.5.1",
+    "inifix==7.0.1",
+    "inifix-cli==1.1.1",
 ]
 
 [project.urls]
 Homepage = "https://github.com/la-niche/inifix-pre-commit"
+
+[tool.uv]
+exclude-newer-package.inifix = false
+exclude-newer-package.inifix-cli = false
