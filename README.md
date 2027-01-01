@@ -10,14 +10,14 @@ Both these hooks can be configured by adding the following snippets to
 
 ```yaml
   - repo: https://github.com/la-niche/inifix-pre-commit.git
-    rev: v1.0.1
+    rev: v1.0.2
     hooks:
       - id: inifix-validate
 ```
 or
 ```yaml
   - repo: https://github.com/la-niche/inifix-pre-commit.git
-    rev: v1.0.1
+    rev: v1.0.2
     hooks:
       - id: inifix-format
 ```
@@ -27,7 +27,7 @@ enable both hooks with no further configuration. Validation and formatting may
 nonetheless be decoupled as
 ```patch
   - repo: https://github.com/la-niche/inifix-pre-commit.git
-    rev: v1.0.1
+    rev: v1.0.2
     hooks:
     - id: inifix-validate
     - id: inifix-format
@@ -56,9 +56,8 @@ This repository serves a minimal Python metapackage, which pins *all* dependenci
 exactly (including the build backend), with the goal of making it as resilient as
 possible to supply chain attacks.
 
-As of version 1.0.1, the entire dependency tree is as follow
-- `inifix-cli==1.1.0`
-  - `inifix==7.0.0`
-  - `click==8.3.3`
-    - `colorama==0.4.6` (Windows only)
-- `flit-core==3.12.0` (build time)
+As of version 1.0.2, the entire dependency tree is as follow
+- `inifix-cli==1.1.1`
+  - `inifix==7.0.1`
+  - `click==8.5.1`
+- `flit-core==4.1.0` (build time)
